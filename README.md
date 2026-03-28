@@ -29,6 +29,13 @@ I used the [SMS Spam Collection](https://raw.githubusercontent.com/justmarkham/D
 
 ---
 
+## What I learned
+- Text preprocessing and TF-IDF
+- How classification models work
+- Limitations of ML on unseen data
+
+---
+
 ## Example
 ```python
 from spam_classifier import model
