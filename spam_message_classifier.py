@@ -32,10 +32,10 @@ print('Accuracy:', accuracy_score(y_test, y_pred))
 print(classification_report(y_test, y_pred))
 
 examples = [
-    'Congratulations! you won a free ticket',
-    'URGENT! claim your prize now',
-    'Hey, are we meeting today?',
-    'Call me when you arrive'
+    "Free money now!!!",
+    "WIN a free prize now",
+    "Hey, are you coming?",
+    "Call me later"
     ]
 
 predictions = model.predict(examples)
